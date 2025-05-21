@@ -1,0 +1,164 @@
+/* ===========================
+   Algemene body styling
+   =========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f7fa;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===========================
+   Container styling voor formulieren, tabellen, koppen
+   =========================== */
+form, table, h2, h3 {
+    max-width: 600px;              /* max breedte */
+    margin: 0 auto 20px auto;      /* centreren + ondermarge */
+    background: white;             /* witte achtergrond */
+    padding: 20px;                 /* binnenruimte */
+    border-radius: 8px;            /* afgeronde hoeken */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* subtiele schaduw */
+}
+
+/* ===========================
+   Koppen styling (h2, h3)
+   =========================== */
+h2, h3 {
+    color: #00539C;               /* blauwe kleur */
+    text-align: center;           /* gecentreerde tekst */
+    margin-bottom: 15px;          /* marge onder */
+}
+
+/* ===========================
+   Input velden styling
+   =========================== */
+/* tekst- en wachtwoordvelden en dropdowns */
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;                  /* breedte 100% van container */
+    padding: 10px 12px;           /* binnenruimte */
+    margin: 8px 0 16px 0;         /* marge boven en onder */
+    border: 1px solid #ccc;       /* lichte grijze rand */
+    border-radius: 5px;           /* afgeronde hoeken */
+    box-sizing: border-box;       /* padding + border tellen mee in breedte */
+    font-size: 1rem;              /* lettergrootte */
+    transition: border-color 0.3s ease; /* animatie bij focus */
+}
+
+/* Focus styling voor input velden */
+input[type="text"]:focus,
+input[type="password"]:focus,
+select:focus {
+    border-color: #00539C;        /* blauwe rand bij focus */
+    outline: none;                /* geen standaard outline */
+}
+
+/* ===========================
+   Submit knop styling
+   =========================== */
+input[type="submit"] {
+    background-color: #00539C;    /* blauwe achtergrond */
+    color: white;                 /* witte tekst */
+    border: none;                 /* geen rand */
+    padding: 12px 20px;           /* binnenruimte */
+    cursor: pointer;              /* cursor pointer bij hover */
+    border-radius: 5px;           /* afgeronde hoeken */
+    font-weight: 600;             /* iets vetter */
+    font-size: 1rem;              /* lettergrootte */
+    transition: background-color 0.3s ease; /* animatie */
+
+    display: block;               /* blok-element om centreren mogelijk te maken */
+    margin: 0 auto 10px;          /* horizontaal centreren + marge onder */
+}
+
+input[type="submit"]:hover {
+    background-color: #003d66;    /* donkerdere blauwe achtergrond bij hover */
+}
+
+/* ===========================
+   Link styling
+   =========================== */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #00539C;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   Tabellen styling
+   =========================== */
+table {
+    border-collapse: collapse;   /* rand tussen cellen weg */
+    width: 100%;                 /* volle breedte */
+}
+
+th, td {
+    text-align: left;
+    padding: 12px 15px;           /* binnenruimte cellen */
+    border-bottom: 1px solid #ddd; /* subtiele lijn onder rij */
+}
+
+th {
+    background-color: #00539C;    /* blauwe achtergrond kolomkoppen */
+    color: white;                 /* witte tekst */
+}
+
+/* Rij highlight bij hover */
+tr:hover {
+    background-color: #f1f7ff;
+}
+
+/* ===========================
+   Kleine inline form knop (bijv. 'Verwijder' in tabel)
+   =========================== */
+form[style*="display:inline;"] input[type="submit"] {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    background-color: #d9534f;    /* rood */
+    border-radius: 4px;
+}
+
+form[style*="display:inline;"] input[type="submit"]:hover {
+    background-color: #c9302c;    /* donkerder rood bij hover */
+}
+
+/* ===========================
+   Bericht styling (fouten / succes)
+   =========================== */
+.message {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.success {
+    background-color: #d4edda;    /* lichtgroene achtergrond */
+    color: #155724;               /* donkergroene tekst */
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background-color: #f8d7da;    /* lichtrode achtergrond */
+    color: #721c24;               /* donkerrode tekst */
+    border: 1px solid #f5c6cb;
+}
+
+/* ===========================
+   Verwijder inline form zonder witte achtergrond/padding/shadow
+   =========================== */
+form[style*="display:inline;"] {
+    background: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
