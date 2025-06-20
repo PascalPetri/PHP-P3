@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Idee indienen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Deel jouw idee</h2>
+  <form method="post" action="verwerk_idee.php">
+    <label>
+      Titel:<br>
+      <input type="text" name="titel" required>
+    </label>
+
+    <label>
+      Naam: *<br>
+      <input type="text" name="naam" required>
+    </label>
+
+    <label>
+      E-mail:<br>
+      <input type="email" name="email">
+    </label>
+
+    <label>
+      Categorie:<br>
+      <select name="categorie" required>
+        <option value="">-- Kies een categorie --</option>
+        <option value="milieu">Milieu</option>
+        <option value="onderwijs">Onderwijs</option>
+        <option value="techniek">Techniek</option>
+        <option value="overig">Overig</option>
+      </select>
+    </label>
+
+    <label>
+      Bericht:<br>
+      <textarea name="bericht" rows="5" required></textarea>
+    </label>
+
+    <button type="submit">Indienen</button>
+  </form>
+
+  <a href="overzicht.php">📄 Bekijk ingediende ideeën</a>
+</body>
+</html>
